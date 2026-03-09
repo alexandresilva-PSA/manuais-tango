@@ -1,0 +1,99 @@
+- title: Consulta de XMLs
+  url: /manuais/consulta-xmls/
+  icon: cloud_download
+  description: Pesquisa, relatórios e exportação de NFe/CTe
+  version: '3.0'
+  updated: '2026-03-09'
+- title: 1.1.Download do arquivo xml NF-e
+  url: /manuais/download-xml-nfe/
+  icon: download
+  description: Quando o cliente não possui os arquivos xml e é necessário para analise
+    precisamos baixar os arquivos manualmente (um a um) através de um site gratuito.
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 1.2.Consultas de NCM
+  url: /manuais/consultas-ncm/
+  icon: search
+  description: A consulta de NCM é realizada para verificar a tributação de PIS e
+    COFINS dos produtos conforme o período, atividade da empresa e tipo de operação.
+    Após realizar as consultas uma por uma, incluímos es
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 1.3. Consulta de CNPJ (CNAE e SN)
+  url: /manuais/consulta-cnpj/
+  icon: badge
+  description: 'Manual: 1.3. Consulta de CNPJ (CNAE e SN)'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 1.4.Apuração do DIFAL
+  url: /manuais/apuracao-difal/
+  icon: calculate
+  description: Mapear consultas de NCM para identificar beneficio fiscal
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 1.5.Levantamento de Crédito PISCOFINS
+  url: /manuais/levantamento-credito-pis/
+  icon: account_balance
+  description: 'Manual: 1.5.Levantamento de Crédito PISCOFINS'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 1.6.Controle de Saldos PIS_COFINS_IPI
+  url: /manuais/controle-saldos-pis/
+  icon: savings
+  description: 'Manual: 1.6.Controle de Saldos PIS_COFINS_IPI'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 1.7.Quebra de Obrigações Acessórias (SPEDs) em Excel
+  url: /manuais/quebra-obrigacoes-sped/
+  icon: description
+  description: 'O QUE MAPEAR:  • Tipos de SPED processados (EFD-Contribuições, EFD-ICMS/IPI,
+    ECD) • De onde vêm os arquivos (email/SharePoint/Taxcel) • O que significa "quebrar"
+    (quais dados extrair, quais blocos) • '
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 2.0 Revisão de Tributos (IRPF, PIS/COFINS, IRPJ/CSLL, LCDPR)
+  url: /manuais/revisao-tributos/
+  icon: fact_check
+  description: 'Nesta etapa é feita análise do Livro Caixa do Produtor Rural - LCDPR.
+    Para isso utilizamos do arquivo txt disponibilizado pelo cliente, transformarmos  em
+    planilha com ajuda do Taxsheets e realizamos '
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 2.2.Elaboração de Papéis de Trabalho Contábeis e Fiscais
+  url: /manuais/elaboracao-papeis-trabalho/
+  icon: edit_document
+  description: 'MARCO 1: PADRONIZAÇÃO DE PAPÉIS DE TRABALHO - Processo 1.2'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 2.3.Controle de Contratos Fixos e Acompanhamento de Prazos
+  url: /manuais/controle-contratos-fixos/
+  icon: event_note
+  description: 'MARCO 2: IMPLEMENTAÇÃO DO POWER BI - Processo 2.1'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 3.0.Planejamento Tributário
+  url: /manuais/planejamento-tributario/
+  icon: trending_up
+  description: 'Manual: 3.0.Planejamento Tributário'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 3.1.Onboarding de Novos Clientes e Solicitação de Documentos
+  url: /manuais/onboarding-novos-clientes/
+  icon: person_add
+  description: 'MARCO 4: PROCESSOS TRANSVERSAIS - Processo 4.1'
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 3.2.Controle e Acompanhamento de Projetos Tributários
+  url: /manuais/controle-projetos-tributarios/
+  icon: assignment
+  description: 'O QUE MAPEAR:  • Onde estão os dados hoje (ferramenta/planilha/sistema)
+    • Quais informações controlam (cliente, serviço, status, responsável, prazo, percentual)
+    • Ciclo de vida: como entra um projeto '
+  version: '1.0'
+  updated: '2026-03-09'
+- title: 3.3.Distribuição de Carga de Trabalho e Performance da Equipe
+  url: /manuais/distribuicao-carga-trabalho/
+  icon: groups
+  description: 'MARCO 2: IMPLEMENTAÇÃO DO POWER BI - Processo 2.2'
+  version: '1.0'
+  updated: '2026-03-09'

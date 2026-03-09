@@ -1,0 +1,44 @@
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+Gemfile.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+package-lock.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.bak
+
+# Scripts de migração (não precisam ir pro deploy)
+migrate_to_jekyll.py
+compilar_md.py
+scripts/
+
+# Arquivos fonte originais (Tango exports)
+1.1.*/
+1.2.*/
+1.3.*/
+1.4.*/
+1.5.*/
+1.6.*/
+1.7.*/
+2.0 */
+2.2.*/
+2.3.*/
+3.0.*/
+3.1.*/
+3.2.*/
+3.3.*/
+
+# Compilado
+Manual_Completo_Compilado.md
